@@ -25,3 +25,4 @@ Google Cədvəldəki məlumatları itirmək istəmirsinizsə, cədvəli CSV kimi
 admin paneldəki funksiyalarla yenidən daxil edə bilərsiniz, və ya ilk istifadədən
 sonra şagird məlumatları avtomatik yenidən yaranacaq.
 # my-project
+# technobladeneverdies4674goddila
